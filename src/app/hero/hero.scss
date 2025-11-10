@@ -1,0 +1,27 @@
+.hero {
+background: linear-gradient(180deg, #6c63ff 0%, #7f73ff 100%);
+color: white;
+padding: 100px 0;
+text-align: center;
+}
+
+
+.hero-buttons {
+margin: 20px 0;
+
+
+button.outline {
+background: transparent;
+border: 2px solid white;
+margin-left: 10px;
+}
+}
+
+
+.stats {
+display: flex;
+justify-content: center;
+gap: 40px;
+margin-top: 40px;
+flex-wrap: wrap;
+}
